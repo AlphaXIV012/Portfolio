@@ -149,17 +149,17 @@ const filters = ['All', 'Web App', 'Website', 'E-commerce', 'CMS']
 
 const portfolio = [
   ['Nextflow App', 'Web App', portfolio1, " "],
-  ['Business Landing Page', 'Website', portfolio10],
+  // ['Business Landing Page', 'Website', portfolio10],
   ['Quiz App', 'Web App', portfolio3, 'https://quiz-app-66ww.vercel.app/'],
-  ['WordPress Blog', 'CMS', portfolio4],
-  ['Analytics Dashboard', 'Web App', portfolio2],
-  ['Service Website', 'Website', portfolio11],
-  ['Checkout Flow', 'E-commerce', portfolio8],
-  ['CMS Portfolio Site', 'CMS', portfolio5],
-  ['Booking Platform', 'Web App', portfolio7],
-  ['SaaS Website', 'Website', portfolio12],
-  ['Product Catalog', 'E-commerce', portfolio9],
-  ['Custom CMS Pages', 'CMS', portfolio6],
+  // ['WordPress Blog', 'CMS', portfolio4],
+  // ['Analytics Dashboard', 'Web App', portfolio2],
+  // ['Service Website', 'Website', portfolio11],
+  // ['Checkout Flow', 'E-commerce', portfolio8],
+  // ['CMS Portfolio Site', 'CMS', portfolio5],
+  // ['Booking Platform', 'Web App', portfolio7],
+  // ['SaaS Website', 'Website', portfolio12],
+  // ['Product Catalog', 'E-commerce', portfolio9],
+  // ['Custom CMS Pages', 'CMS', portfolio6],
 ]
 
 const profileHighlights = [
