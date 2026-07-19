@@ -12,7 +12,7 @@ import portfolio6 from './assets/portfolio-site/portfolio/portfolio-6.webp'
 import portfolio7 from './assets/portfolio-site/portfolio/portfolio-7.webp'
 import portfolio8 from './assets/portfolio-site/portfolio/portfolio-8.webp'
 import portfolio9 from './assets/portfolio-site/portfolio/portfolio-9.webp'
-import portfolio10 from './assets/portfolio-site/portfolio/portfolio-10.webp'
+import nexoraImg from './assets/portfolio-site/portfolio/nexoraImg.png'
 import portfolio11 from './assets/portfolio-site/portfolio/portfolio-11.webp'
 import portfolio12 from './assets/portfolio-site/portfolio/portfolio-12.webp'
 
@@ -145,12 +145,12 @@ const resume = [
   },
 ]
 
-const filters = ['All', 'Web App', 'Website', 'E-commerce', 'CMS']
+const filters = ['All', 'Web App', , , ]
 
 const portfolio = [
-  ['Nextflow App', 'Web App', portfolio1, " "],
-  // ['Business Landing Page', 'Website', portfolio10],
-  ['Quiz App', 'Web App', portfolio3, 'https://quiz-app-66ww.vercel.app/'],
+  ['Nextflow App', 'Web App', portfolio1, " ", 'https://nexflow-app-ten.vercel.app/'],
+  ['Nexora Web Consultants', 'Web App', nexoraImg, "", 'https://nexora-iota-pearl.vercel.app/'],
+  ['Quiz App', 'Web App', portfolio3, "", 'https://quiz-app-66ww.vercel.app/'],
   // ['WordPress Blog', 'CMS', portfolio4],
   // ['Analytics Dashboard', 'Web App', portfolio2],
   // ['Service Website', 'Website', portfolio11],
@@ -454,7 +454,7 @@ function App() {
                 return (
                 <Card key={title} href={link} target={link ? '_blank' : undefined} rel={link ? 'noreferrer' : undefined} className="group block overflow-hidden bg-zinc-950">
                   <div className="relative aspect-[4/3] overflow-hidden">
-                    <img src={image} alt={title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                    <a href={link}><img src={image} alt={title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /></a>
                     <div className="absolute inset-0 flex items-end bg-gradient-to-t from-zinc-950/90 via-zinc-950/10 to-transparent p-5 opacity-100">
                       <div>
                         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-300">{category}</p>
